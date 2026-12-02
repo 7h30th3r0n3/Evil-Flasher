@@ -1,0 +1,9 @@
+{
+  "name": "Evil-StickS3 - beta",
+  "version": "beta",
+  "new_install_prompt_erase": true,
+  "builds": [
+    { "chipFamily": "ESP32-S3",
+      "parts": [ { "path": "../firmware/evil-sticks3/evil-sticks3-beta.bin", "offset": 0 } ] }
+  ]
+}
