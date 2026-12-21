@@ -1,0 +1,16 @@
+{
+  "name": "Evil-StickC Plus v2.0.0",
+  "version": "2.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-stickcplus1-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,16 @@
 {
-  "name": "Evil-Cardputer → AWOK Dual Touch v2",
-  "version": "1.5.6",
+  "name": "Evil-AWOK Dual Touch v2 v2.0.0",
+  "version": "2.0.0",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32",
-      "parts": [ { "path": "../firmware/awok-dual-touch-v2/evil-awok-touch-v2-v1.5.6-full.bin", "offset": 0 } ] }
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-awok-touch-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
   ]
 }

@@ -1,9 +1,16 @@
 {
-  "name": "Evil-StickS3 - beta",
-  "version": "beta",
+  "name": "Evil-StickS3 v2.0.0",
+  "version": "2.0.0",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32-S3",
-      "parts": [ { "path": "../firmware/evil-sticks3/evil-sticks3-beta.bin", "offset": 0 } ] }
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-sticks3-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
   ]
 }

@@ -1,9 +1,16 @@
 {
-  "name": "Evil-Core2 (M5Stack Core2)",
-  "version": "1.5.1",
+  "name": "Evil-M5Core2 v2.0.0",
+  "version": "2.0.0",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32",
-      "parts": [ { "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/Evil-Core2-v1.5.1.bin", "offset": 0 } ] }
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-core2-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
   ]
 }

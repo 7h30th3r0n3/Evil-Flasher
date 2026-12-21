@@ -1,9 +1,16 @@
 {
-  "name": "Evil-CYD2USB (Cheap Yellow Display) - beta",
-  "version": "beta",
+  "name": "Evil-CYD v2.0.0",
+  "version": "2.0.0",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32",
-      "parts": [ { "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/Evil-CYD2USB-Beta.bin", "offset": 0 } ] }
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-cyd-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
   ]
 }

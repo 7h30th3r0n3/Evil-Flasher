@@ -1,9 +1,16 @@
 {
-  "name": "Evil-Cardputer (M5Cardputer)",
-  "version": "1.5.9",
+  "name": "Evil-Cardputer v2.0.0",
+  "version": "2.0.0",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32-S3",
-      "parts": [ { "path": "../firmware/m5cardputer/evil-cardputer-v1.5.9-full.bin", "offset": 0 } ] }
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-cardputer-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
   ]
 }

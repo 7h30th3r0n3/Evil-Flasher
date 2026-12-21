@@ -1,9 +1,16 @@
 {
-  "name": "Evil-Core3 (M5Stack CoreS3)",
-  "version": "1.1.9",
+  "name": "Evil-CoreS3 / SE v2.0.0",
+  "version": "2.0.0",
   "new_install_prompt_erase": true,
   "builds": [
-    { "chipFamily": "ESP32-S3",
-      "parts": [ { "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/Evil-Core3-v1.1.9.bin", "offset": 0 } ] }
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "https://raw.githubusercontent.com/7h30th3r0n3/Evil-M5Project/main/binaries/evil-cores3-v2.0.0-full.bin",
+          "offset": 0
+        }
+      ]
+    }
   ]
 }
