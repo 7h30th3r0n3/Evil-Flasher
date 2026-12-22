@@ -203,6 +203,11 @@
       <li>Flashing <b>erases</b> the chip's existing contents (it offers a full erase).</li>
       <li>Firmware is served from the official
         <a href="https://github.com/7h30th3r0n3/Evil-M5Project" target="_blank" rel="noopener">Evil-M5Project</a> repo.</li>
+      <li><b>Optional plug-and-play expansion modules</b> (ESP32-C5 5 GHz + GNSS &amp; CC1101/nRF24 RF caps):
+        <a href="https://www.pingequa.com/collections/for-cardputer?dt_id=3857457&amp;utm_source=affiliate&amp;ref=7h30th3r0n3" target="_blank" rel="noopener">Cardputer ADV</a> ·
+        <a href="https://www.pingequa.com/collections/for-m5stick?dt_id=3857457&amp;utm_source=affiliate&amp;ref=7h30th3r0n3" target="_blank" rel="noopener">M5StickS3 &amp; StickC+</a> ·
+        <a href="https://www.pingequa.com/products/scout-lite?dt_id=3857457&amp;utm_source=affiliate&amp;ref=7h30th3r0n3" target="_blank" rel="noopener">Scout Lite (USB-C C5 + GPS)</a>
+        (code <code>EVIL5</code> for 5% off).</li>
     </ul>
   </div>
 
@@ -227,7 +232,7 @@ const DEVICES = [
     note:"" },
   { group:"M5Stack", id:"m5cardputer", name:"Evil-Cardputer ADV", chip:"ESP32-S3", flash:"8 MB", ver:"2.0.0",
     dl:"Hold the <b>G0</b> button <b>while</b> plugging in USB to enter download mode.",
-    note:"Same firmware as the Cardputer - flashes the identical binary." },
+    note:"Same firmware as the Cardputer - flashes the identical binary. Optional plug-and-play caps: <a href=\"https://collabs.shop/ofcl4f\" target=\"_blank\" rel=\"noopener\">Scout Cap</a> (5 GHz C5 + GNSS) · <a href=\"https://collabs.shop/yu8kfp\" target=\"_blank\" rel=\"noopener\">Hydra RF 433</a> / <a href=\"https://collabs.shop/7fxkdd\" target=\"_blank\" rel=\"noopener\">868</a> / <a href=\"https://www.pingequa.com/products/cardputer-adv-hydra-rf-924?dt_id=3857457&amp;utm_source=affiliate&amp;ref=7h30th3r0n3\" target=\"_blank\" rel=\"noopener\">915</a> (CC1101 + nRF24)." },
   { group:"M5Stack", id:"evil-atoms3", name:"Evil-AtomS3", chip:"ESP32-S3", flash:"8 MB", ver:"1.5.6",
     dl:"Hold the screen button <b>~2 s</b> (green LED) while plugging in for download mode.",
     note:"Cardputer-based fork (v1.5.6): IMU tilt navigation + single button. No PSRAM → MJPEG is best-effort." },
@@ -245,11 +250,11 @@ const DEVICES = [
     dl:"Auto-reset over USB. If it fails, hold the side reset button while plugging in.", note:"" },
   { group:"M5Stack", id:"evil-sticks3", name:"Evil-StickS3", chip:"ESP32-S3", flash:"8 MB", ver:"2.0.0",
     dl:"Native USB - auto-reset over USB. If flashing fails, hold the <b>BtnA</b> (front) button while plugging in USB.",
-    note:"" },
+    note:"Optional plug-and-play RF + MicroSD: <a href=\"https://www.pingequa.com/products/m5stack-sticks3-rf-pack-424?dt_id=3857457&amp;utm_source=affiliate&amp;ref=7h30th3r0n3\" target=\"_blank\" rel=\"noopener\">RF Pack 424 (433)</a> / <a href=\"https://www.pingequa.com/products/s3-rf924?dt_id=3857457&amp;utm_source=affiliate&amp;ref=7h30th3r0n3\" target=\"_blank\" rel=\"noopener\">RF Pack 924 (915)</a> (CC1101 + nRF24 + MicroSD)." },
   { group:"M5Stack", id:"stickcplus1", name:"Evil-StickC Plus", chip:"ESP32", flash:"4 MB", ver:"2.0.0",
-    dl:"Auto-reset over USB.", note:"M5StickC Plus (ESP32-PICO). Three-button navigation." },
+    dl:"Auto-reset over USB.", note:"M5StickC Plus (ESP32-PICO). Three-button navigation. Optional plug-and-play RF: <a href=\"https://collabs.shop/4sfrow\" target=\"_blank\" rel=\"noopener\">Stick RF 424</a> (433 MHz CC1101 + nRF24)." },
   { group:"M5Stack", id:"stickcplus2", name:"Evil-StickC Plus2", chip:"ESP32", flash:"8 MB", ver:"2.0.0",
-    dl:"Auto-reset over USB.", note:"M5StickC Plus2 (ESP32-PICO-V3). Three-button navigation." },
+    dl:"Auto-reset over USB.", note:"M5StickC Plus2 (ESP32-PICO-V3). Three-button navigation. Optional plug-and-play RF: <a href=\"https://collabs.shop/4sfrow\" target=\"_blank\" rel=\"noopener\">Stick RF 424</a> (433 MHz CC1101 + nRF24)." },
   { group:"AWOK", id:"awok-dual-mini-v2", name:"Evil-AWOK Dual Mini v2", chip:"ESP32", flash:"16 MB", ver:"2.0.0",
     dl:"Flip the DIP switch to the <b>white ESP32</b> side (CP2102 port). Auto-reset - no button to hold.",
     note:"128×128 ST7735S display. If flashing reports “ESP32-S2”, flip the DIP back to the white ESP32 side." },
