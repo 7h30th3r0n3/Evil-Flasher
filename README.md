@@ -6,6 +6,8 @@ install. Includes the **AWOK Dual ESP32 Mini v2** port.
 
 👉 **Site: https://7h30th3r0n3.github.io/Evil-Flasher/**
 
+No device yet? Try the firmware in the [Evil-M5Project simulator](https://7h30th3r0n3.github.io/Evil-Simulator/).
+
 ## Supported devices
 
 | Device | Chip | Firmware | .bin source |
