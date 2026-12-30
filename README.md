@@ -17,6 +17,7 @@ No device yet? Try the firmware in the [Evil-M5Project simulator](https://7h30th
 | M5Cardputer ADV | ESP32-S3 | 1.5.5 | same bin as M5Cardputer |
 | M5AtomS3 | ESP32-S3 | 1.1.7 | raw Evil-M5Project |
 | M5Stack CoreS3 / SE | ESP32-S3 | 1.1.9 | raw Evil-M5Project |
+| M5PaperMono (LoRa + NFC, e-paper) | ESP32-S3 | 2.0.0 | raw Evil-M5Project |
 | M5Stack Core2 | ESP32 | 1.3.9 | raw Evil-M5Project |
 | M5Stack Fire | ESP32 | 1.3.9 | raw Evil-M5Project |
 | M5StickC Plus/Plus2 | ESP32 | beta | raw Evil-M5Project |
