@@ -2,6 +2,7 @@
   "name": "Evil-AtomS3R v1.5.6",
   "version": "1.5.6",
   "new_install_prompt_erase": true,
+  "new_install_improv_wait_time": 0,
   "builds": [
     { "chipFamily": "ESP32-S3",
       "parts": [ { "path": "../firmware/evil-atoms3r/evil-atoms3r-v1.5.6-full.bin", "offset": 0 } ] }

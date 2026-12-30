@@ -11,9 +11,11 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="Evil-Flasher">
 <meta property="og:description" content="Flash Evil-M5Project onto your ESP32 straight from the browser. No install.">
-<meta property="og:image" content="https://7h30th3r0n3.github.io/Evil-Flasher/assets/logo.jpg">
+<meta property="og:image" content="https://7h30th3r0n3.github.io/Evil-Flasher/assets/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#08060a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -108,6 +110,10 @@
   footer{text-align:center;color:var(--dim);font-size:13px;margin-top:32px;line-height:1.8}
   .disc{font-size:12px;color:#7a7186;margin-top:18px;text-align:center;max-width:620px;margin:18px auto 0}
 
+  /* --- star prompt --- */
+  a.badge{text-decoration:none;margin-left:6px}
+  a.badge:hover{border-color:var(--fire1);color:#ffe3c4}
+
   /* --- serial monitor --- */
   .slive{display:inline-block;width:9px;height:9px;border-radius:50%;background:#555;margin-right:7px;vertical-align:middle}
   .slive.on{background:#39d98a;box-shadow:0 0 8px #39d98a}
@@ -136,6 +142,7 @@
     <h1 class="wordmark">Evil<span class="dot">·</span>Flasher</h1>
     <p class="tag">Summon Evil-M5Project onto your ESP32 - straight from the browser.</p>
     <span class="badge">⚡ No install · Web Serial</span>
+    <a class="badge" href="https://github.com/7h30th3r0n3/Evil-M5Project" target="_blank" rel="noopener">⭐ Star on GitHub</a>
   </header>
 
   <div class="alert err" id="nowebserial">
@@ -345,6 +352,43 @@ function render(){
 }
 sel.addEventListener('change',render);
 render();
+
+/* ---- Star prompt --------------------------------------------------------
+   Added to the install dialog's own "Installation complete!" screen. The manifests
+   set new_install_improv_wait_time to 0 (no Evil firmware speaks Improv), so that
+   screen shows right after the write instead of 10 s later. ESP Web Tools has no public "finished" event: a Lit
+   controller checks the dialog's internal state after each render
+   (checked against 10.5.2). If a later version renames them, the prompt just
+   stops showing and flashing is unaffected. Clicked once = not shown again. */
+(function(){
+  const KEY='evil-star-prompt';
+  const starred=()=>{ try{ return localStorage.getItem(KEY)==='1'; }catch(e){ return false; } };
+  function makePrompt(){
+    const box=document.createElement('div');
+    box.slot='content'; box.className='evil-star'; box.style.cssText='text-align:center;padding-top:0';
+    box.innerHTML='<p style="margin:0 0 14px;font-size:15px;line-height:1.5">Evil-M5Project is free and open source.<br>A star on GitHub helps other people find it.</p>'+
+      '<a href="https://github.com/7h30th3r0n3/Evil-M5Project" target="_blank" rel="noopener" style="display:inline-block;padding:13px 24px;border-radius:12px;'+
+      'font:800 15px Orbitron,sans-serif;color:#1a0600;text-decoration:none;background:linear-gradient(135deg,#ff9a20,#ff3b1f 55%,#c81d4a)">⭐ Star Evil-M5Project</a>';
+    box.querySelector('a').addEventListener('click',()=>{ try{ localStorage.setItem(KEY,'1'); }catch(e){} box.remove(); });
+    return box;
+  }
+  function watch(dlg){
+    if(typeof dlg.addController!=='function') return;
+    let box=null;
+    dlg.addController({ hostUpdated(){
+      const done = dlg._state==='INSTALL' && !!dlg._installState && dlg._installState.state==='finished'
+        && dlg._client!==undefined;   // undefined = still on "Wrapping up"
+      if(done && !box && !starred()){
+        const host=dlg.shadowRoot && dlg.shadowRoot.querySelector('ew-dialog');
+        if(host){ box=makePrompt(); host.appendChild(box); }
+      } else if(!done && box){ box.remove(); box=null; }
+    }});
+  }
+  new MutationObserver(list=>{
+    for(const m of list) for(const n of m.addedNodes)
+      if(n.localName==='ewt-install-dialog') customElements.whenDefined('ewt-install-dialog').then(()=>watch(n));
+  }).observe(document.body,{ childList:true });
+})();
 </script>
 
 <script>
